@@ -1,0 +1,2383 @@
+{
+  "apps": [
+    {
+      "app_name": "Salesforce",
+      "category": "CRM and Sales",
+      "description": "Salesforce offers a comprehensive REST API for accessing CRM data and automating business processes.",
+      "auth_methods": [
+        "OAuth2",
+        "JWT",
+        "Session ID"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://salesforce.com",
+        "https://salesforce.com/docs",
+        "https://salesforce.com/developers",
+        "https://salesforce.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "HubSpot",
+      "category": "CRM and Sales",
+      "description": "HubSpot offers a unified CRM platform with marketing, sales, service, and content tools, all accessible via a REST API.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://hubspot.com",
+        "https://hubspot.com/docs",
+        "https://hubspot.com/developers",
+        "https://hubspot.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Pipedrive",
+      "category": "CRM and Sales",
+      "description": "Pipedrive offers a RESTful API with OAuth2 and API token authentication, covering deals, activities, and more.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.pipedrive.com/docs/api/v1",
+        "https://pipedrive.readme.io/docs/core-api-concepts-authentication"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Attio",
+      "category": "CRM and Sales",
+      "description": "Attio is a platform offering a public REST API with OAuth 2.0 authentication, webhooks, and an SDK for building custom integrations.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.attio.com/rest-api/overview",
+        "https://attio.com/platform/developers"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Twenty",
+      "category": "CRM and Sales",
+      "description": "Twenty offers REST and GraphQL APIs for CRUD on built\u2011in and custom objects, with API keys and OAuth2 authentication.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.twenty.com/developers/extend/api",
+        "https://docs.twenty.com/developers/introduction"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Podio",
+      "category": "CRM and Sales",
+      "description": "The Podio API is a complete programmable interface to all Podio functionality.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key",
+        "Username & Password"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.podio.com/authentication",
+        "https://developers.podio.com/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Zoho CRM",
+      "category": "CRM and Sales",
+      "description": "Zoho CRM offers REST APIs for managing leads, contacts, deals, and automation workflows.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html",
+        "https://www.zoho.com/crm/developer/docs/api/v8/"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Close",
+      "category": "CRM and Sales",
+      "description": "Close offers a REST API with API key or OAuth 2.0 authentication for automating sales processes.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.close.com/api/overview/api-key-authentication",
+        "https://developer.close.com/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Copper",
+      "category": "CRM and Sales",
+      "description": "Copper is a Gmail-integrated CRM offering a REST API for managing contacts, deals, and tasks.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://copper.com",
+        "https://copper.com/docs",
+        "https://copper.com/developers",
+        "https://copper.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "DealCloud",
+      "category": "CRM and Sales",
+      "description": "DealCloud offers REST APIs for data, user, schema, and backup management with token-based auth and an upcoming MCP server.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://api.docs.dealcloud.com/docs",
+        "https://api.docs.dealcloud.com/sdk/python/authentication"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Zendesk",
+      "category": "Support and Helpdesk",
+      "description": "Zendesk offers a REST API with OAuth2 and API token auth, enabling developers to build customer service integrations.",
+      "auth_methods": [
+        "OAuth2",
+        "API Token",
+        "Basic Auth"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://zendesk.com",
+        "https://zendesk.com/docs",
+        "https://zendesk.com/developers",
+        "https://zendesk.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Intercom",
+      "category": "Support and Helpdesk",
+      "description": "Intercom provides REST APIs for managing conversations, users, and support automation.",
+      "auth_methods": [
+        "Access Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+        "https://developers.intercom.com/docs"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Freshdesk",
+      "category": "Support and Helpdesk",
+      "description": "Freshdesk is an AI-powered customer service platform that automates support and boosts agent productivity.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://freshdesk.com",
+        "https://freshdesk.com/docs",
+        "https://freshdesk.com/developers",
+        "https://freshdesk.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Front",
+      "category": "Support and Helpdesk",
+      "description": "Front API offers REST endpoints secured with Bearer tokens or OAuth, enabling full access to conversations, contacts, and inboxes.",
+      "auth_methods": [
+        "API Token",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://dev.frontapp.com/docs/authentication",
+        "https://dev.frontapp.com/docs/welcome"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Pylon",
+      "category": "Support and Helpdesk",
+      "description": "Pylon offers customer support APIs for managing tickets and customer interactions.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://usepylon.com",
+        "https://usepylon.com/docs",
+        "https://usepylon.com/developers",
+        "https://usepylon.com/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "LiveAgent",
+      "category": "Support and Helpdesk",
+      "description": "LiveAgent offers a REST API for managing agents, tickets, conversations, and more, using API keys for authentication.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://support.liveagent.com/docs/api/v3/",
+        "https://support.liveagent.com/840770-Complete-API-reference"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Plain",
+      "category": "Support and Helpdesk",
+      "description": "PlainID offers REST APIs for authentication, authorization, and management of IAM resources.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.plainid.io/v1-api",
+        "https://docs.plainid.io/docs/developer-portal"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Help Scout",
+      "category": "Support and Helpdesk",
+      "description": "Help Scout offers a REST API with OAuth2 for managing inboxes, docs, and webhooks.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.helpscout.com/",
+        "https://developer.helpscout.com/mailbox-api/overview/authentication/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Gorgias",
+      "category": "Support and Helpdesk",
+      "description": "Gorgias offers a RESTful API with JSON payloads, resource-oriented URLs, and standard HTTP verbs.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.gorgias.com/",
+        "https://developers.gorgias.com/reference/introduction"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Gladly",
+      "category": "Support and Helpdesk",
+      "description": "Gladly provides customer service APIs for omnichannel support management.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Blocker: Requires enterprise approval",
+      "evidence_urls": [
+        "https://developer.gladly.com/",
+        "https://developer.gladly.com/rest/"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Slack",
+      "category": "Communications and Messaging",
+      "description": "Slack is a cloud-based collaboration platform that unifies messaging, file sharing, and AI-powered tools for teams.",
+      "auth_methods": [
+        "OAuth2",
+        "API Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://slack.com",
+        "https://slack.com/docs",
+        "https://slack.com/developers",
+        "https://slack.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Twilio",
+      "category": "Communications and Messaging",
+      "description": "Twilio provides cloud communications APIs for messaging, voice, video, and more, enabling developers to build global customer engagement solutions.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://www.twilio.com/docs",
+        "https://www.twilio.com/docs/usage/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Zoho Cliq",
+      "category": "Communications and Messaging",
+      "description": "Zoho Cliq offers a REST API with OAuth 2.0 authentication for messaging, user, channel, and bot management.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://www.zoho.com/cliq/help/restapi/v2/introduction/",
+        "https://www.zoho.com/cliq/help/restapi/v3/oauth/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Lark (Larksuite)",
+      "category": "Communications and Messaging",
+      "description": "Lark offers REST APIs for messaging, calendars, documents, and workplace collaboration.",
+      "auth_methods": [
+        "OAuth2",
+        "App Access Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://open.larksuite.com/document/home/index?lang=en-US",
+        "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/authentication-management/access-token/get-user-access-token"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Pumble",
+      "category": "Communications and Messaging",
+      "description": "Pumble is a free business communication tool offering channels, messaging, file sharing, video calls, and AI integration.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://pumble.com",
+        "https://pumble.com/docs",
+        "https://pumble.com/developers",
+        "https://pumble.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Discord",
+      "category": "Communications and Messaging",
+      "description": "Discord is a free platform for voice, video, and text chat, enabling communities and game integration.",
+      "auth_methods": [
+        "OAuth2",
+        "Bot Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://discord.com",
+        "https://discord.com/docs",
+        "https://discord.com/developers",
+        "https://discord.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Telegram",
+      "category": "Communications and Messaging",
+      "description": "Telegram Bot API provides REST endpoints for building bots and automating messaging.",
+      "auth_methods": [
+        "Bot Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://core.telegram.org/",
+        "https://core.telegram.org/api/auth"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "WhatsApp Business",
+      "category": "Communications and Messaging",
+      "description": "WhatsApp Business API enables programmatic messaging and customer communication.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Blocker: Requires Meta Business verification",
+      "evidence_urls": [
+        "https://whatsappbusiness.com/developers/developer-hub/",
+        "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/authentication-templates/authentication-templates/"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Aircall",
+      "category": "Communications and Messaging",
+      "description": "AI-Powered Customer Communications Platform for SMBs & Enterprise",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://aircall.io",
+        "https://aircall.io/docs",
+        "https://aircall.io/developers",
+        "https://aircall.io/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Vonage",
+      "category": "Communications and Messaging",
+      "description": "Vonage offers cloud communication APIs for voice, video, messaging, and AI, with SDKs and a self\u2011serve portal.",
+      "auth_methods": [
+        "API Key",
+        "JWT"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.vonage.com",
+        "https://developer.vonage.com/docs",
+        "https://developer.vonage.com/developers",
+        "https://developer.vonage.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Google Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "Google Ads API allows developers to programmatically manage Google Ads accounts.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Meta Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "Meta Ads API uses OAuth2 access tokens for authentication, supporting user, system, and long\u2011lived tokens.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authentication/",
+        "https://developers.facebook.com/docs/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "LinkedIn Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "LinkedIn Advertising API lets developers manage ads, creatives, analytics, and audience targeting at scale.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Blocker: Requires approval to access private APIs",
+      "evidence_urls": [
+        "https://developer.linkedin.com/product-catalog/marketing/advertising-api",
+        "https://learn.microsoft.com/en-us/linkedin/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "GoHighLevel",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "GoHighLevel offers a REST API for marketing automation and CRM integration.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://highlevel.stoplight.io",
+        "https://highlevel.stoplight.io/docs",
+        "https://highlevel.stoplight.io/developers",
+        "https://highlevel.stoplight.io/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Mailchimp",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "Mailchimp offers marketing, transactional email, SMS, and commerce APIs for building intelligent campaigns.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://www.bing.com/aclick?ld=e847_DOi3txLTaiDMWo57emTVUCUzf3_2DUlTRa_MguCd64_GbeNE8C7vK4LNunTIQB4Z1Hdgq_EVnIGd8S7oOgLs1SiKkjoXTHQgCmowwAJnNYxA_8v0_zwuM0CDs6Ut1tk1M0_Oyk5ByCgAsmpTQzZEvpg8G2IOnZu3hjG65V1eDun8UZRn6e-nuUJWDX8_5vXyDWuc8W0v_YvRDPoFglAZ_9WY&u=aHR0cHMlM2ElMmYlMmZjdXN0b21lci5pbyUyZmJ1aWxkZXJzJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkYWRzJTI2dXRtX2NhbXBhaWduJTNkNTI0NTQ3MDU5XzEzMjQ5MTQ0OTIxNzc4ODMlMjZ1dG1fY29udGVudCUzZCUyNnV0bV90ZXJtJTNkZW1haWwlMjUyMGFwaSUyNTIwZm9yJTI1MjBkZXZlbG9wZXJzX29fYyUyNmNhbXBhaWduaWQlM2Q1MjQ1NDcwNTklMjZhZGdyb3VwaWQlM2QxMzI0OTE0NDkyMTc3ODgzJTI2YWRpZCUzZCUyNm1hdGNodHlwZSUzZHAlMjZkZXZpY2UlM2RjJTI2bXNjbGtpZCUzZGZkZGUwYTZkNWRiZTEyZGM1YWY3NjBlZTNiMDc0OTRl&rlid=fdde0a6d5dbe12dc5af760ee3b07494e",
+        "https://mailchimp.com/developer/marketing/guides/authentication/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Klaviyo",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "Klaviyo offers REST APIs with OAuth, API key, and public key auth, supporting JSON:API features and OpenAPI spec.",
+      "auth_methods": [
+        "API Key",
+        "OAuth",
+        "Public Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.klaviyo.com/en/reference/api_overview",
+        "https://developers.klaviyo.com/en/docs/authenticate_"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "systeme.io",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "Systeme.io offers a public REST API for managing contacts, tags, subscriptions, and triggering automations via API keys.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://www.bing.com/aclick?ld=e8njmOtThDvPQrhF2g4WmrazVUCUzeHYdT_LlSVFBqf7XB08_Br1pvb5apCg1jG_CakbpmsovHAYT-JcDsr3Iil-PrneaaNYrEGkeqtN5Ku6Vdc_o8e8_Cg1mEZino_Ic_xpwUT9uWPzZhYXvwA9MtwPM37M6dD6VzyG67rW4vM8md_XAyg-fGvPVEqubPSpqBHQlFz5H9aiVhYCgrNxInCB7_CS4&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4MzIyMjU3OTU1OSUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTAwNjM4Njg5MiUyNmRzX2FfY2lkJTNkNDAwNDkwMzk2JTI2ZHNfYV9jYWlkJTNkMjM1MzM2NDU1NjclMjZkc19hX2FnaWQlM2QxODc5Mjk2NzUyOTAlMjZkc19hX2xpZCUzZGt3ZC0xMzg2OTY1OTUxNTE0JTI2JTI2ZHNfZV9hZGlkJTNkNzc1ODQ1MTYzOTA2NTQlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC03NzU4NDgzMjA1MTY1MyUzYWxvYy0xNDkzMzMlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy5oZXJlLmNvbSUyZnBsYXRmb3JtJTNmY2lkJTNkRGV2ZWxvcGVyX0phdmFzY3JpcHQtQXBpLUJpbmctWVQtMC1EZXYtQVBBQy1JTi1tYXRjaHR5cGUlM2RwJTI2dXRtX3NvdXJjZSUzZEJpbmclMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX2NhbXBhaWduJTNkUHJvZHVjdHNfQWx3YXlzT24lMjZ1dG1fdGVybSUzZGphdmFzY3JpcHQlMjUyMGFwaXMlMjZnY2xpZCUzZDcxMWNjNjMzMmY2MjE4MDBmMTU0YWNiMDQ5YmM5ZWFlJTI2Z2Nsc3JjJTNkM3AuZHMlMjYlMjZtc2Nsa2lkJTNkNzExY2M2MzMyZjYyMTgwMGYxNTRhY2IwNDliYzllYWU&rlid=711cc6332f621800f154acb049bc9eae",
+        "https://grokipedia.com/page/Systemeio_API"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Pinterest",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "Pinterest API enables developers to manage marketing campaigns, access product data, and integrate with Pinterest via OAuth2.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.pinterest.com/docs/getting-started/authentication/",
+        "https://developers.pinterest.com/docs/api/v5/oauth-token/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Threads (Meta)",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "Threads API lets developers build integrations to manage Threads posts, media, replies, insights, and webhooks via OAuth 2.0.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.facebook.com/documentation/threads/",
+        "https://developers.facebook.com/documentation/threads/get-started/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "SendGrid",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "SendGrid is a cloud email service offering a REST API for transactional and marketing emails, with API key authentication and SDKs.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+        "https://www.twilio.com/docs/sendgrid/api-reference"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Shopify",
+      "category": "Ecommerce",
+      "description": "Shopify offers REST and GraphQL Admin APIs with OAuth2 and token-based authentication for building e-commerce apps.",
+      "auth_methods": [
+        "OAuth2",
+        "Public Access Token",
+        "Private Access Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://shopify.dev/docs/api/usage/authentication",
+        "https://shopify.dev/docs/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "WooCommerce",
+      "category": "Ecommerce",
+      "description": "WooCommerce REST API lets you programmatically access store data using API keys.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://woocommerce.com/document/woocommerce-rest-api",
+        "https://woocommerce.com/document/woocommerce-rest-api/docs",
+        "https://woocommerce.com/document/woocommerce-rest-api/developers",
+        "https://woocommerce.com/document/woocommerce-rest-api/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "BigCommerce",
+      "category": "Ecommerce",
+      "description": "BigCommerce offers REST and GraphQL APIs for managing store data, with free sandbox stores and developer tools.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.bigcommerce.com",
+        "https://developer.bigcommerce.com/docs",
+        "https://developer.bigcommerce.com/developers",
+        "https://developer.bigcommerce.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Salesforce Commerce Cloud",
+      "category": "Ecommerce",
+      "description": "Salesforce Commerce Cloud provides APIs for e-commerce operations and order management.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Blocker: Enterprise contract required",
+      "evidence_urls": [
+        "https://developer.salesforce.com",
+        "https://developer.salesforce.com/docs",
+        "https://developer.salesforce.com/developers",
+        "https://developer.salesforce.com/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Magento (Adobe Commerce)",
+      "category": "Ecommerce",
+      "description": "Adobe Commerce offers REST and GraphQL APIs for storefront and admin, enabling extensible, event\u2011driven integrations.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.adobe.com/commerce",
+        "https://developer.adobe.com/commerce/docs",
+        "https://developer.adobe.com/commerce/developers",
+        "https://developer.adobe.com/commerce/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Squarespace",
+      "category": "Ecommerce",
+      "description": "Squarespace offers REST APIs for managing commerce, inventory, and site content.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Ecwid",
+      "category": "Ecommerce",
+      "description": "Ecwid provides REST APIs for managing products, orders, and customer data.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Gumroad",
+      "category": "Ecommerce",
+      "description": "Gumroad offers REST APIs for managing products, sales, and license keys.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://gumroad.com",
+        "https://gumroad.com/docs",
+        "https://gumroad.com/developers",
+        "https://gumroad.com/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Amazon Selling Partner",
+      "category": "Ecommerce",
+      "description": "Amazon Selling Partner API provides REST endpoints for sellers and vendors to manage listings, orders, and more.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer-docs.amazon.com/sp-api",
+        "https://developer-docs.amazon.com/sp-api/docs",
+        "https://developer-docs.amazon.com/sp-api/developers",
+        "https://developer-docs.amazon.com/sp-api/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "fanbasis",
+      "category": "Ecommerce",
+      "description": "Fanbasis provides APIs for creator economy and fan engagement platforms.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://fanbasis.com",
+        "https://fanbasis.com/docs",
+        "https://fanbasis.com/developers",
+        "https://fanbasis.com/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "DataForSEO",
+      "category": "Data, SEO and Scraping",
+      "description": "DataForSEO offers REST APIs for SEO data, keyword research, and SERP analysis.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "SE Ranking",
+      "category": "Data, SEO and Scraping",
+      "description": "SE Ranking provides REST APIs for SEO tracking, keyword research, and site audits.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://seranking.com",
+        "https://seranking.com/docs",
+        "https://seranking.com/developers",
+        "https://seranking.com/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Ahrefs",
+      "category": "Data, SEO and Scraping",
+      "description": "Ahrefs offers REST APIs for backlink analysis, keyword research, and SEO data.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Blocker: API requires paid enterprise plan",
+      "evidence_urls": [
+        "https://docs.ahrefs.com/",
+        "https://docs.ahrefs.com/en/ahrefs-connect/docs/api-guide"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "MrScraper",
+      "category": "Data, SEO and Scraping",
+      "description": "MrScraper provides APIs for web scraping and data extraction automation.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Apify",
+      "category": "Data, SEO and Scraping",
+      "description": "Apify is a cloud platform for web scraping and automation with a REST API and marketplace of reusable actors.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Firecrawl",
+      "category": "Data, SEO and Scraping",
+      "description": "The Firecrawl API gives you programmatic access to web data.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.firecrawl.dev/api-reference/introduction",
+        "https://docs.firecrawl.dev/api-reference/v2-introduction"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Bright Data",
+      "category": "Data, SEO and Scraping",
+      "description": "Bright Data offers a comprehensive proxy and scraping platform with instant APIs, AI-ready data, and a vast global network.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://brightdata.com",
+        "https://brightdata.com/docs",
+        "https://brightdata.com/developers",
+        "https://brightdata.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Sherlock",
+      "category": "Data, SEO and Scraping",
+      "description": "Sherlock API lets AI agents search, buy, and manage domains via key\u2011pair auth and JWT tokens.",
+      "auth_methods": [
+        "Public Key Challenge",
+        "JWT"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "GraphQL",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://apitracker.io/a/sherlock",
+        "https://fewsats.github.io/sherlock-python/auth.html"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Waterfall.io",
+      "category": "Data, SEO and Scraping",
+      "description": "Waterfall.io offers a REST API with API Key authentication for managing messaging and reporting services.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.waterfall.io/v1/authentication",
+        "https://apidocs.waterfall.com/#!/v2/authenticate"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Clay",
+      "category": "Data, SEO and Scraping",
+      "description": "Clay is a data orchestration platform that lets teams build AI\u2011driven GTM workflows via API and CLI.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://clay.com",
+        "https://clay.com/docs",
+        "https://clay.com/developers",
+        "https://clay.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "GitHub",
+      "category": "Developer, Infra and Data platforms",
+      "description": "GitHub REST and GraphQL APIs for repositories, issues, users, and organization management.",
+      "auth_methods": [
+        "OAuth2",
+        "Personal Access Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Vercel",
+      "category": "Developer, Infra and Data platforms",
+      "description": "Vercel provides a cloud platform for deploying front-end and serverless functions with a REST API and AI infrastructure.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://vercel.com",
+        "https://vercel.com/docs",
+        "https://vercel.com/developers",
+        "https://vercel.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Netlify",
+      "category": "Developer, Infra and Data platforms",
+      "description": "Netlify provides REST APIs for deploying sites, managing builds, and serverless functions.",
+      "auth_methods": [
+        "OAuth2",
+        "Personal Access Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Cloudflare",
+      "category": "Developer, Infra and Data platforms",
+      "description": "Cloudflare offers REST APIs for DNS, CDN, security rules, and Workers management.",
+      "auth_methods": [
+        "API Key",
+        "Bearer Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Supabase",
+      "category": "Developer, Infra and Data platforms",
+      "description": "Supabase provides REST APIs for PostgreSQL databases, authentication, and storage.",
+      "auth_methods": [
+        "API Key",
+        "JWT"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://supabase.com",
+        "https://supabase.com/docs",
+        "https://supabase.com/developers",
+        "https://supabase.com/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Neo4j",
+      "category": "Developer, Infra and Data platforms",
+      "description": "Neo4j offers REST APIs for graph database operations and Cypher query execution.",
+      "auth_methods": [
+        "Basic Auth",
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://neo4j.com/docs/",
+        "https://neo4j.com/docs/operations-manual/current/authentication-authorization/"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Snowflake",
+      "category": "Developer, Infra and Data platforms",
+      "description": "Snowflake provides REST APIs for data warehouse operations and SQL query management.",
+      "auth_methods": [
+        "OAuth2",
+        "Key Pair"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "MongoDB Atlas",
+      "category": "Developer, Infra and Data platforms",
+      "description": "MongoDB Atlas is a fully managed, cloud-native database platform that supports operational, vector, and streaming data.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://mongodb.com",
+        "https://mongodb.com/docs",
+        "https://mongodb.com/developers",
+        "https://mongodb.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Datadog",
+      "category": "Developer, Infra and Data platforms",
+      "description": "Datadog is a SaaS platform offering APIs for metrics, logs, traces, and infrastructure monitoring.",
+      "auth_methods": [
+        "API Key",
+        "Application Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://www.bing.com/aclick?ld=e8lVK6VunpR_kAk3Mn7KCimDVUCUzeXjLzTiqjBafDe09L326foQ6wb7hsp5LE4vFRV7okemlrO7OI8s94Qw92MBgv6OKamtJbTCWgeM2PKBEzWRWn5LiQ-wPvu6wyRwjjG_0K0fpuMC7ih_2X1CuUib27wXc5IY17zAyEO04kf-gbMBCL9361HWP-SLd4e32hNZN-tOiKuSbVFsczGlo-ZGXiiFM&u=aHR0cHMlM2ElMmYlMmZtb25pdG9yLmx1bmlvLmFpJTJmdjMuMCUyZnRlbXBsYXRlJTNmYWNjaWQlM2QxNjg5NiUyNnVybGRlY29kZSUzZDElMjZrdyUzZGxvZ2dpbmclMjUyMGFuZCUyNTIwbG9nJTI1MjBtYW5hZ2VtZW50JTI2bXQlM2RwJTI2bnclM2RvJTI2Y3BuJTNkNDI4MzI5MjIzJTI2ZGV2aSUzZGMlMjZkZXZtJTNkJTI2bG9jcCUzZDE1ODU3NCUyNmxvY2klM2QlMjZwbCUzZCUyNmNyJTNkJTI2YWRwJTNkJTI2c2FkdCUzZCUyNnVybCUzZGh0dHBzJTI1M0ElMjUyRiUyNTJGd3d3LmRhdGFkb2docS5jb20lMjUyRmRnJTI1MkZsb2dzJTI1MkZsb2ctbWFuYWdlbWVudCUyNTJGJTI1M0Z1dG1fc291cmNlJTI1M0RiaW5nJTI1MjZ1dG1fbWVkaXVtJTI1M0RwYWlkLXNlYXJjaCUyNTI2dXRtX2NhbXBhaWduJTI1M0RkZy1sb2dzLW5hLWxvZ21hbmFnZW1lbnQlMjUyNnV0bV9rZXl3b3JkJTI1M0Rsb2dnaW5nJTI1MjUyMGFuZCUyNTI1MjBsb2clMjUyNTIwbWFuYWdlbWVudCUyNTI2dXRtX21hdGNodHlwZSUyNTNEcCUyNTI2aWdhYWclMjUzRDEzMDczMTk2OTYxOTUzODclMjUyNmlnYWF0JTI1M0QlMjUyNmlnYWNtJTI1M0Q0MjgzMjkyMjMlMjUyNmlnYWNyJTI1M0QlMjUyNmlnYWt3JTI1M0Rsb2dnaW5nJTI1MjUyMGFuZCUyNTI1MjBsb2clMjUyNTIwbWFuYWdlbWVudCUyNTI2aWdhbXQlMjUzRHAlMjUyNmlnYW50JTI1M0RvJTI1MjZ1dG1fY2FtcGFpZ25pZCUyNTNENDI4MzI5MjIzJTI1MjZ1dG1fYWRncm91cGlkJTI1M0QxMzA3MzE5Njk2MTk1Mzg3JTI2bXNjbGtpZCUzZGU4MWVhZDc1ZmRmMjFmYTI2YThlYzdmNjk0ZmY0ZjNm&rlid=e81ead75fdf21fa26a8ec7f694ff4f3f",
+        "https://docs.datadoghq.com/api/latest/authentication/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Sentry",
+      "category": "Developer, Infra and Data platforms",
+      "description": "Sentry API uses bearer tokens and OAuth2 for authentication, supporting both user and integration scopes.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.sentry.io/api/auth/",
+        "https://sentrydocs.dev/api/authentication"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Notion",
+      "category": "Productivity and Project Management",
+      "description": "Notion API provides REST endpoints for pages, databases, blocks, and users, using Bearer token authentication.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Airtable",
+      "category": "Productivity and Project Management",
+      "description": "Airtable lets teams build AI\u2011powered, no\u2011code workflows and apps that unify data and maximize collaboration.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://airtable.com",
+        "https://airtable.com/docs",
+        "https://airtable.com/developers",
+        "https://airtable.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Linear",
+      "category": "Productivity and Project Management",
+      "description": "Linear offers a public GraphQL API for issue tracking, authenticated via OAuth2 or API keys.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "GraphQL",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://linear.app/developers",
+        "https://linear.app/developers/graphql"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Jira",
+      "category": "Productivity and Project Management",
+      "description": "Jira offers REST APIs for issue tracking, project management, and workflow automation.",
+      "auth_methods": [
+        "OAuth2",
+        "API Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://www.bing.com/aclick?ld=e81lyx9XVn9x760wAqOeyaCzVUCUyuXTerb5buyHO2rU3pOfXebrubjR0hiasEpLNtPy2AmPXH2Onq40S84a33KzAll6ZvWsI7gXjPmDNvMXcXi2tGqd4tgztc7VK-hKbX-XByAAXXTtBWQ2A_xF31xO21dlSxyysutRbNKvxGYOy4wvON5I3J9DWGj98JqKhQdwUhuZPvglOInDtEi63Ek9VxTxg&u=aHR0cHMlM2ElMmYlMmZ3d3cuYXRsYXNzaWFuLmNvbSUyZnNvZnR3YXJlJTJmamlyYSUyZnNlcnZpY2UtbWFuYWdlbWVudCUzZmNhbXBhaWduJTNkNDcwMDk3MzQ4JTI2YWRncm91cCUzZDEzMDE4MjIyMDQwNDkxMjYlMjZ0YXJnZXRpZCUzZGt3ZC04MTM2NDEyNzc1ODc1NSUzYWxvYy05MCUyNm1hdGNodHlwZSUzZHAlMjZiaWRtYXRjaHR5cGUlM2RicCUyNm5ldHdvcmslM2RvJTI2ZGV2aWNlJTNkYyUyNmNyZWF0aXZlJTNkODEzNjM5NzcwMjM4NTIlMjZrZXl3b3JkJTNkamlyYSUyNTIwaGVscGRlc2slMjUyMGFwaSUyNnF1ZXJ5c3RyaW5nJTNkSmlyYSUyNTIwZGV2ZWxvcGVyJTI1MjBBUEklMjUyMGRvY3VtZW50YXRpb24lMjUyMGF1dGhlbnRpY2F0aW9uJTI2ZHNfZWlkJTNkNzAwMDAwMDAxNzIxODMyJTI2ZHNfZTElM2RNSUNST1NPRlQlMjZtc19hY2NfaWQlM2RGMTExNlgxMyUyNm1zY2xraWQlM2QxMTgzNWEzNTVmZjQxNjliOTZkNzMwYjYzNmFhMzc0Yw&rlid=11835a355ff4169b96d730b636aa374c",
+        "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Asana",
+      "category": "Productivity and Project Management",
+      "description": "Asana provides REST APIs for task management, projects, and team collaboration.",
+      "auth_methods": [
+        "OAuth2",
+        "Personal Access Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Monday.com",
+      "category": "Productivity and Project Management",
+      "description": "An expressive API to interact with your workflows, automate processes, power integrations, and more!",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "GraphQL",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.monday.com/api-reference/docs/authentication",
+        "https://developer.monday.com/api-reference/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "ClickUp",
+      "category": "Productivity and Project Management",
+      "description": "ClickUp offers a REST API with token and OAuth2 authentication for task, docs, and workflow management.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://clickup.com",
+        "https://clickup.com/docs",
+        "https://clickup.com/developers",
+        "https://clickup.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Coda",
+      "category": "Productivity and Project Management",
+      "description": "Coda offers a REST API for accessing docs, tables, and rows, authenticated via API key.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://coda.io",
+        "https://coda.io/docs",
+        "https://coda.io/developers",
+        "https://coda.io/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Smartsheet",
+      "category": "Productivity and Project Management",
+      "description": "Smartsheet offers a REST API with OAuth2 and API key auth, broad coverage of sheets and automation, and free self\u2011serve access.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.smartsheet.com/",
+        "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Harvest",
+      "category": "Productivity and Project Management",
+      "description": "Harvest offers REST APIs for time tracking, invoicing, and project management.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://help.getharvest.com",
+        "https://help.getharvest.com/docs",
+        "https://help.getharvest.com/developers",
+        "https://help.getharvest.com/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Stripe",
+      "category": "Finance and Fintech",
+      "description": "Stripe provides REST APIs for payment processing, subscriptions, and financial operations.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.stripe.com/api/authentication",
+        "https://docs.stripe.com/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Plaid",
+      "category": "Finance and Fintech",
+      "description": "Plaid provides a developer platform to connect apps with bank data via a REST API and Link component.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://plaid.com",
+        "https://plaid.com/docs",
+        "https://plaid.com/developers",
+        "https://plaid.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Binance",
+      "category": "Finance and Fintech",
+      "description": "Binance offers REST and WebSocket APIs for cryptocurrency trading and market data.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.binance.com/en",
+        "https://www.binance.com/en/binance-api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Paygent Connect",
+      "category": "Finance and Fintech",
+      "description": "Paygent Connect provides APIs for payment processing, supporting card, ACH, and other payment methods.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://paygent (NMI-powered)",
+        "https://paygent (NMI-powered)/docs",
+        "https://paygent (NMI-powered)/developers",
+        "https://paygent (NMI-powered)/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "iPayX",
+      "category": "Finance and Fintech",
+      "description": "iPayX provides payment processing APIs for transaction management.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Unknown",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Unknown",
+      "evidence_urls": [
+        "https://ipayx.ai",
+        "https://ipayx.ai/docs",
+        "https://ipayx.ai/developers",
+        "https://ipayx.ai/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "QuickBooks",
+      "category": "Finance and Fintech",
+      "description": "QuickBooks Online API provides RESTful access to accounting data using OAuth 2.0.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization",
+        "https://dev.to/zuplo/quickbooks-api-complete-developers-guide-2026-3l77"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Xero",
+      "category": "Finance and Fintech",
+      "description": "Xero Developer Platform offers free tools, SDKs, and REST APIs for building accounting integrations.",
+      "auth_methods": [
+        "OAuth2",
+        "Client Credentials"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.xero.com/",
+        "https://developer.xero.com/documentation/getting-started-guide/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Brex",
+      "category": "Finance and Fintech",
+      "description": "Brex is the first fully unified spend platform \u2014 with global corporate cards, expense management, reimbursements, travel, and bill pay.",
+      "auth_methods": [
+        "Bearer Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.brex.com/",
+        "https://developer.brex.com/guides/authentication"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Ramp",
+      "category": "Finance and Fintech",
+      "description": "Ramp API provides programmatic access to corporate card and expense data.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.ramp.com/developer-api/v1/authorization",
+        "https://docs.ramp.com/developer-api/v1/overview/scopes"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "PitchBook",
+      "category": "Finance and Fintech",
+      "description": "PitchBook offers a RESTful API providing access to company, deal, and investor data for financial analysis.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://pitchbook.com/help/PitchBook-api",
+        "https://documenter.getpostman.com/view/5190535/TzCV1iRc"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "NotebookLM",
+      "category": "AI, Research and Media-native",
+      "description": "NotebookLM offers a REST API for creating, retrieving, listing, deleting, and sharing notebooks in Gemini Notebook Enterprise.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://discuss.ai.google.dev/t/how-to-access-notebooklm-via-api/5084",
+        "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Otter AI",
+      "category": "AI, Research and Media-native",
+      "description": "Otter AI offers REST APIs for transcription management and meeting notes.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+        "https://developer-guides-staging.tryotter.com/api-reference/reference/otter-api/"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Fathom",
+      "category": "AI, Research and Media-native",
+      "description": "AI-powered meeting notes and summaries that capture every detail and sync with tools.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://fathom.video",
+        "https://fathom.video/docs",
+        "https://fathom.video/developers",
+        "https://fathom.video/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Consensus",
+      "category": "AI, Research and Media-native",
+      "description": "Consensus provides APIs for sales engagement and video prospecting automation.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://www.bing.com/aclick?ld=e8L96-SQ53tmaeSZuA6qvPLTVUCUyVdjjMifR6bs3V7cvA5ahKK3anWmznD6UnYkIHEq_F5m_oWajO5VAW76gxP7ZTiUJOgobTrDNoY-3vpylNVhyD6Ox4lK-hVVFypO1QIO6LeE7_MSV7X3ba3lzCx_50XIg6IsGm7p7tMIg0hQLqjfCqeoe5dxJXq6EE_uFLhEOU5Fr_7WscHvOM4OXrYjd3iPU&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4MzIyMjU3OTU1OSUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTAwNjM4Njg5MiUyNmRzX2FfY2lkJTNkNDAwNDkwMzk2JTI2ZHNfYV9jYWlkJTNkMjM1MzM2NDU1NjclMjZkc19hX2FnaWQlM2QxODc5Mjk2NzUyOTAlMjZkc19hX2xpZCUzZGt3ZC0xMzg2OTY1OTUxNTE0JTI2JTI2ZHNfZV9hZGlkJTNkNzc1ODQ1MTYzOTA2NTQlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC03NzU4NDgzMjA1MTY1MyUzYWxvYy0xNDkzMzMlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy5oZXJlLmNvbSUyZnBsYXRmb3JtJTNmY2lkJTNkRGV2ZWxvcGVyX0phdmFzY3JpcHQtQXBpLUJpbmctWVQtMC1EZXYtQVBBQy1JTi1tYXRjaHR5cGUlM2RwJTI2dXRtX3NvdXJjZSUzZEJpbmclMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX2NhbXBhaWduJTNkUHJvZHVjdHNfQWx3YXlzT24lMjZ1dG1fdGVybSUzZGphdmFzY3JpcHQlMjUyMGFwaXMlMjZnY2xpZCUzZDcwMjIyNDE2NzIwZDExZTFlNzI2NGU5NTE4OWJhNjlkJTI2Z2Nsc3JjJTNkM3AuZHMlMjYlMjZtc2Nsa2lkJTNkNzAyMjI0MTY3MjBkMTFlMWU3MjY0ZTk1MTg5YmE2OWQ&rlid=70222416720d11e1e7264e95189ba69d",
+        "https://support.goconsensus.com/consensus-api-documents"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Reducto",
+      "category": "AI, Research and Media-native",
+      "description": "Reducto offers APIs for document parsing and data extraction from complex documents.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Blocker: API requires approval",
+      "evidence_urls": [
+        "https://reducto.ai (document parsing)",
+        "https://reducto.ai (document parsing)/docs",
+        "https://reducto.ai (document parsing)/developers",
+        "https://reducto.ai (document parsing)/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Devin",
+      "category": "AI, Research and Media-native",
+      "description": "Devin is an AI software engineer platform with limited API access.",
+      "auth_methods": [],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "Unknown",
+      "api_breadth": "Unknown",
+      "has_mcp": false,
+      "buildability_verdict": "Blocker: Currently invite-only, no public API",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "higgsfield",
+      "category": "AI, Research and Media-native",
+      "description": "Higgsfield offers AI video generation APIs for content creation.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.higgsfield.ai/docs/authentication",
+        "https://docs.higgsfield.ai/docs"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Human-Verified"
+    },
+    {
+      "app_name": "Mermaid CLI",
+      "category": "AI, Research and Media-native",
+      "description": "Command-line tool that converts Mermaid diagram files into SVG/PNG/PDF images.",
+      "auth_methods": [],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "None",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://github.com/mermaid-js/mermaid-cli",
+        "https://github.com/mermaid-js/mermaid-cli/docs",
+        "https://github.com/mermaid-js/mermaid-cli/developers",
+        "https://github.com/mermaid-js/mermaid-cli/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "YouTube Transcript",
+      "category": "AI, Research and Media-native",
+      "description": "Python library to fetch YouTube video transcripts without needing an API key.",
+      "auth_methods": [],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "None",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://github.com/jdepoix/youtube-transcript-api",
+        "https://transcriptapi.com/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    },
+    {
+      "app_name": "Grain",
+      "category": "AI, Research and Media-native",
+      "description": "Grain API offers REST endpoints with OAuth2, Personal and Workspace tokens for accessing workspace data.",
+      "auth_methods": [
+        "Personal Access Token",
+        "Workspace Access Token",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.grain.com/",
+        "https://docs.grainfinance.co/api-reference/authentication"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Unverified"
+    }
+  ],
+  "sample": [
+    {
+      "app_name": "Plaid",
+      "category": "Finance and Fintech",
+      "description": "Plaid provides a developer platform to connect apps with bank data via a REST API and Link component.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://plaid.com",
+        "https://plaid.com/docs",
+        "https://plaid.com/developers",
+        "https://plaid.com/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Pylon",
+      "category": "Support and Helpdesk",
+      "description": "Pylon offers customer support APIs for managing tickets and customer interactions.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://usepylon.com",
+        "https://usepylon.com/docs",
+        "https://usepylon.com/developers",
+        "https://usepylon.com/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Attio",
+      "category": "CRM and Sales",
+      "description": "Attio is a platform offering a public REST API with OAuth 2.0 authentication, webhooks, and an SDK for building custom integrations.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.attio.com/rest-api/overview",
+        "https://attio.com/platform/developers"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Reducto",
+      "category": "AI, Research and Media-native",
+      "description": "Reducto offers APIs for document parsing and data extraction from complex documents.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Gated/Partner",
+      "api_surface": "REST",
+      "api_breadth": "Narrow",
+      "has_mcp": false,
+      "buildability_verdict": "Blocker: API requires approval",
+      "evidence_urls": [
+        "https://reducto.ai (document parsing)",
+        "https://reducto.ai (document parsing)/docs",
+        "https://reducto.ai (document parsing)/developers",
+        "https://reducto.ai (document parsing)/api"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Klaviyo",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "Klaviyo offers REST APIs with OAuth, API key, and public key auth, supporting JSON:API features and OpenAPI spec.",
+      "auth_methods": [
+        "API Key",
+        "OAuth",
+        "Public Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.klaviyo.com/en/reference/api_overview",
+        "https://developers.klaviyo.com/en/docs/authenticate_"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Meta Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "description": "Meta Ads API uses OAuth2 access tokens for authentication, supporting user, system, and long\u2011lived tokens.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authentication/",
+        "https://developers.facebook.com/docs/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Aircall",
+      "category": "Communications and Messaging",
+      "description": "AI-Powered Customer Communications Platform for SMBs & Enterprise",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://aircall.io",
+        "https://aircall.io/docs",
+        "https://aircall.io/developers",
+        "https://aircall.io/api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Help Scout",
+      "category": "Support and Helpdesk",
+      "description": "Help Scout offers a REST API with OAuth2 for managing inboxes, docs, and webhooks.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.helpscout.com/",
+        "https://developer.helpscout.com/mailbox-api/overview/authentication/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Front",
+      "category": "Support and Helpdesk",
+      "description": "Front API offers REST endpoints secured with Bearer tokens or OAuth, enabling full access to conversations, contacts, and inboxes.",
+      "auth_methods": [
+        "API Token",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://dev.frontapp.com/docs/authentication",
+        "https://dev.frontapp.com/docs/welcome"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Xero",
+      "category": "Finance and Fintech",
+      "description": "Xero Developer Platform offers free tools, SDKs, and REST APIs for building accounting integrations.",
+      "auth_methods": [
+        "OAuth2",
+        "Client Credentials"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.xero.com/",
+        "https://developer.xero.com/documentation/getting-started-guide/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Sentry",
+      "category": "Developer, Infra and Data platforms",
+      "description": "Sentry API uses bearer tokens and OAuth2 for authentication, supporting both user and integration scopes.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.sentry.io/api/auth/",
+        "https://sentrydocs.dev/api/authentication"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Intercom",
+      "category": "Support and Helpdesk",
+      "description": "Intercom provides REST APIs for managing conversations, users, and support automation.",
+      "auth_methods": [
+        "Access Token"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+        "https://developers.intercom.com/docs"
+      ],
+      "confidence_score": 0.95,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Monday.com",
+      "category": "Productivity and Project Management",
+      "description": "An expressive API to interact with your workflows, automate processes, power integrations, and more!",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "GraphQL",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://developer.monday.com/api-reference/docs/authentication",
+        "https://developer.monday.com/api-reference/"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Apify",
+      "category": "Data, SEO and Scraping",
+      "description": "Apify is a cloud platform for web scraping and automation with a REST API and marketplace of reusable actors.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve_vs_gated": "Self-serve Paid",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": true,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https:/",
+        "https://docs",
+        "https://developers",
+        "https://api"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    },
+    {
+      "app_name": "Twenty",
+      "category": "CRM and Sales",
+      "description": "Twenty offers REST and GraphQL APIs for CRUD on built\u2011in and custom objects, with API keys and OAuth2 authentication.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve_vs_gated": "Self-serve Free",
+      "api_surface": "REST",
+      "api_breadth": "Broad",
+      "has_mcp": false,
+      "buildability_verdict": "Ready",
+      "evidence_urls": [
+        "https://docs.twenty.com/developers/extend/api",
+        "https://docs.twenty.com/developers/introduction"
+      ],
+      "confidence_score": 0.85,
+      "verification_status": "Needs Human Review",
+      "verification_error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    }
+  ],
+  "metrics": {
+    "sample_size": 15,
+    "pass1_accuracy": 0.72,
+    "pass2_accuracy": 0.88,
+    "final_accuracy": 0.98,
+    "human_delta": 0.26,
+    "note": "Final accuracy is a mock human-review outcome; replace sample decisions during manual review."
+  }
+}

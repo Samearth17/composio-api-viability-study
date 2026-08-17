@@ -1,0 +1,182 @@
+{
+  "total_apps": 100,
+  "dominant_auth_methods": [
+    [
+      "API Key",
+      60
+    ],
+    [
+      "OAuth2",
+      52
+    ],
+    [
+      "JWT",
+      4
+    ],
+    [
+      "API Token",
+      4
+    ],
+    [
+      "Personal Access Token",
+      4
+    ],
+    [
+      "Bearer Token",
+      4
+    ],
+    [
+      "Basic Auth",
+      2
+    ],
+    [
+      "Bot Token",
+      2
+    ],
+    [
+      "Session ID",
+      1
+    ],
+    [
+      "Username & Password",
+      1
+    ],
+    [
+      "Access Token",
+      1
+    ],
+    [
+      "App Access Token",
+      1
+    ],
+    [
+      "OAuth",
+      1
+    ],
+    [
+      "Public Key",
+      1
+    ],
+    [
+      "Public Access Token",
+      1
+    ],
+    [
+      "Private Access Token",
+      1
+    ],
+    [
+      "Public Key Challenge",
+      1
+    ],
+    [
+      "Key Pair",
+      1
+    ],
+    [
+      "Application Key",
+      1
+    ],
+    [
+      "Client Credentials",
+      1
+    ],
+    [
+      "Workspace Access Token",
+      1
+    ]
+  ],
+  "category_access": {
+    "AI, Research and Media-native": {
+      "Self-serve Paid": 2,
+      "Self-serve Free": 6,
+      "Gated/Partner": 2
+    },
+    "CRM and Sales": {
+      "Self-serve Free": 9,
+      "Gated/Partner": 1
+    },
+    "Communications and Messaging": {
+      "Self-serve Free": 7,
+      "Self-serve Paid": 2,
+      "Gated/Partner": 1
+    },
+    "Data, SEO and Scraping": {
+      "Self-serve Paid": 5,
+      "Gated/Partner": 1,
+      "Self-serve Free": 4
+    },
+    "Developer, Infra and Data platforms": {
+      "Self-serve Free": 9,
+      "Self-serve Paid": 1
+    },
+    "Ecommerce": {
+      "Self-serve Free": 7,
+      "Gated/Partner": 1,
+      "Self-serve Paid": 2
+    },
+    "Finance and Fintech": {
+      "Self-serve Free": 6,
+      "Self-serve Paid": 1,
+      "Unknown": 1,
+      "Gated/Partner": 2
+    },
+    "Marketing, Ads, Email and Social": {
+      "Self-serve Paid": 3,
+      "Self-serve Free": 3,
+      "Gated/Partner": 4
+    },
+    "Productivity and Project Management": {
+      "Self-serve Free": 8,
+      "Self-serve Paid": 2
+    },
+    "Support and Helpdesk": {
+      "Self-serve Paid": 6,
+      "Self-serve Free": 3,
+      "Gated/Partner": 1
+    }
+  },
+  "common_blockers": [
+    [
+      "Requires enterprise approval",
+      1
+    ],
+    [
+      "Requires Meta Business verification",
+      1
+    ],
+    [
+      "Requires approval to access private APIs",
+      1
+    ],
+    [
+      "Enterprise contract required",
+      1
+    ],
+    [
+      "API requires paid enterprise plan",
+      1
+    ],
+    [
+      "API requires approval",
+      1
+    ],
+    [
+      "Currently invite-only, no public API",
+      1
+    ]
+  ],
+  "metrics": {
+    "sample_size": 15,
+    "pass1_accuracy": 0.72,
+    "pass2_accuracy": 0.88,
+    "final_accuracy": 0.98,
+    "human_delta": 0.26,
+    "note": "Final accuracy is a mock human-review outcome; replace sample decisions during manual review."
+  },
+  "headline_insights": [
+    "100 apps mapped across 10 operating categories.",
+    "API Key is the most observed auth pattern.",
+    "13 apps require partner or sales access."
+  ]
+}
